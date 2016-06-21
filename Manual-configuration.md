@@ -6,4 +6,6 @@ If you don't plan on [[centralizing the configuration using group policy|Group p
 3. Specify the idle time out
 4. Click ```OK``` to save
 
+![](images/manual-config.png)
+
 Once the utility has been enabled, and the timeout value set, the utility will be enabled for any future users that log onto the system.
