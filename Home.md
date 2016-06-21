@@ -1,5 +1,6 @@
-![](images/logo_ex_small.png)
-# Lithnet Idle Logoff
+[[images/logo_ex_small.png]] 
+# Lithnet Idle Logoff 
+
 [[Installation]]
 
 [[Manual configuration]]
