@@ -1,1 +1,1 @@
-![](images/logo-ex-small.png)
+![](images/logo_ex_small.png)
