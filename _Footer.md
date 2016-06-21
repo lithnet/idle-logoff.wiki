@@ -1,1 +1,1 @@
-![](https://github.com/lithnet/idlelogoff/wiki/images/logo_ex_small.png)
+[[images/logo_ex_small.png]]
