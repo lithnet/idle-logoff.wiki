@@ -13,3 +13,5 @@ The application can be installed manually, or via package management tool such a
 2. Install the application using an account with administrative credentials
 3. Apply the [[manual configuration]] or [[group policy-based configuration]]
 4. Logoff and log back on to activate the application
+
+The application will need to be installed on every machine on which you want to enforce idle log offs. The agent will not perform any action unless it is enabled, either manually, or via a group policy assigned to the user or computer.
